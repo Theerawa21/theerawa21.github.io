@@ -21,3 +21,9 @@ https://theerawa21.github.io/awards-and-activities.html
 https://theerawa21.github.io/en-awards-and-activities.html
 https://theerawa21.github.io/kanjaporn-saekhow.html
 https://theerawa21.github.io/en-kanjaporn-saekhow.html
+https://theerawa21.github.io/research-and-innovation.html
+https://theerawa21.github.io/en-research-and-innovation.html
+https://theerawa21.github.io/recognition-and-awards.html
+https://theerawa21.github.io/en-recognition-and-awards.html
+https://theerawa21.github.io/student-mentoring.html
+https://theerawa21.github.io/en-student-mentoring.html
