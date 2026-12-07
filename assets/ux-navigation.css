@@ -1,0 +1,31 @@
+/* Unified portfolio navigation | December 2026
+   Classes are prefixed to avoid changing article-specific design systems. */
+.ux-main-nav{position:relative;z-index:25;background:#102a42;color:#f6fbff;border-bottom:1px solid #466274}
+.ux-main-nav .ux-nav-inner{max-width:1110px;width:calc(100% - 40px);margin:auto;display:flex;align-items:center;gap:8px;min-height:55px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;white-space:nowrap;padding:6px 0}
+.ux-main-nav a{display:inline-flex;justify-content:center;align-items:center;flex:0 0 auto;min-height:39px;padding:8px 12px;border-radius:9px;color:#e8f5f7;text-decoration:none;font:600 14px/1.6 'Noto Sans Thai','DM Sans',system-ui,sans-serif;transition:background .15s ease}
+.ux-main-nav a:hover,.ux-main-nav a:focus-visible{background:#21516a;color:#fff}
+.ux-main-nav a[aria-current="location"]{background:#d7f1e9;color:#123d49}
+.ux-standalone header a.ux-lang-link{display:inline-flex;align-items:center;justify-content:center;min-height:38px;border:1px solid #80b6af;border-radius:8px;padding:7px 11px;font-weight:700;font-size:13px;color:#d9f4ee;text-decoration:none}
+.ux-standalone header a.ux-lang-link:hover{background:#1d5364}
+.ux-standalone .ux-skip{position:fixed;z-index:9999;top:-90px;left:12px;background:#fff;color:#072337;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:700}
+.ux-standalone .ux-skip:focus{top:12px}
+.ux-breadcrumb-bar{background:var(--surface,#0c2338);border-bottom:1px solid var(--line,#355466);color:var(--text,#dce9ee)}
+.ux-breadcrumb{max-width:1110px;width:calc(100% - 40px);margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:10px 0;font:500 13px/1.7 'Noto Sans Thai','DM Sans',system-ui,sans-serif}
+.ux-breadcrumb a{color:var(--teal,#9fdfd5);text-decoration:none;font-weight:600}
+.ux-breadcrumb a:hover,.ux-breadcrumb a:focus-visible{text-decoration:underline}
+.ux-breadcrumb .ux-current{color:var(--muted,#a9bdca);max-width:min(70vw,800px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ux-breadcrumb .ux-sep{opacity:.5}
+.ux-toc{box-sizing:border-box;max-width:1110px;margin:25px auto;padding:0;border:1px solid var(--line,#446274);border-radius:13px;background:var(--surface,#10293d);color:var(--text,#eaf3f5);font:400 15px/1.8 'Noto Sans Thai','DM Sans',system-ui,sans-serif;box-shadow:0 6px 19px #0000000a}
+.ux-toc summary{cursor:pointer;list-style:revert;padding:13px 19px;font-size:15px;font-weight:700;color:var(--text,#e8f5f7)}
+.ux-toc summary:hover{background:var(--soft,#214252)}
+.ux-toc nav{padding:5px 17px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ux-toc nav a{display:block;min-width:0;padding:9px 12px;border:1px solid var(--line,#426074);border-radius:9px;color:var(--text,#dbeefa);text-decoration:none;line-height:1.65;font-size:14px;overflow-wrap:anywhere}
+.ux-toc nav a:hover,.ux-toc nav a:focus-visible{border-color:var(--teal,#82d2cd);background:var(--soft,#183b50)}
+.ux-page-end{max-width:1110px;margin:45px auto 20px;padding:20px 0 0;border-top:1px solid var(--line,#3f5665);display:flex;flex-wrap:wrap;gap:11px;align-items:center}
+.ux-page-end a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 15px;border:1px solid var(--line,#507788);border-radius:10px;color:var(--teal,#b5e9e0);font:600 14px/1.6 'Noto Sans Thai','DM Sans',system-ui,sans-serif;text-decoration:none}
+.ux-page-end a:hover,.ux-page-end a:focus-visible{background:var(--soft,#21475c)}
+.ux-return-top{position:fixed;bottom:17px;right:17px;z-index:35;display:none;align-items:center;gap:6px;padding:9px 13px;border:1px solid #59898b;border-radius:999px;background:#11334b;color:#fff;box-shadow:0 5px 18px #0004;font:700 13px/1.6 'Noto Sans Thai','DM Sans',system-ui,sans-serif;cursor:pointer}
+.ux-return-top.ux-visible{display:inline-flex}
+html[lang="en"] .ux-main-nav a,html[lang="en"] .ux-breadcrumb,html[lang="en"] .ux-toc,html[lang="en"] .ux-page-end a,html[lang="en"] .ux-return-top{font-family:'DM Sans','Noto Sans Thai',system-ui,sans-serif}
+@media(max-width:680px){.ux-main-nav .ux-nav-inner{width:calc(100% - 24px);gap:2px}.ux-main-nav a{font-size:13px;padding:8px 10px}.ux-breadcrumb{width:calc(100% - 28px);font-size:12px}.ux-toc{margin:17px 13px}.ux-toc nav{grid-template-columns:1fr}.ux-page-end{margin:26px 14px 14px}.ux-page-end a{flex:1 1 145px;text-align:center}.ux-return-top{right:11px;bottom:11px}}
+@media(prefers-reduced-motion:reduce){.ux-main-nav a{transition:none}}
