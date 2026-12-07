@@ -830,3 +830,13 @@ html[lang="en"] :is(.cd-focus-card h3,.cd-work-card h3,.cd-highlight-card h3,.cd
   :is(.cd-focus-card p,.cd-work-card p,.cd-highlight-card p,.cd-project-card p,.cd-section-head>p,.cd-news-copy p,.gbm-portfolio-row p){font-size:16px;line-height:1.85}
   .page-banner p{font-size:16px}
 }
+
+
+/* GREEN BUSINESS MARKET project-video teaser actions — 2026-12-07 */
+.gbm-teaser-actions{display:flex;flex:0 0 auto;flex-direction:column;align-items:stretch;gap:10px;max-width:260px}
+.gbm-teaser-actions .cd-more-link{width:100%;text-align:center}
+.gbm-teaser-video-link{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid var(--teal);border-radius:10px;color:var(--teal);text-decoration:none;font-family:var(--font-reading,'Noto Sans Thai',sans-serif);font-size:14px;font-weight:600;line-height:1.65;text-align:center}
+.gbm-teaser-video-link:hover,.gbm-teaser-video-link:focus-visible{background:var(--soft)}
+.gbm-portfolio-row .gbm-teaser-venue{color:var(--text);font-size:14px;line-height:1.75;margin:9px 0 0}
+@media(max-width:760px){.gbm-teaser-actions{width:100%;max-width:none;flex-direction:row;flex-wrap:wrap}.gbm-teaser-actions .cd-more-link,.gbm-teaser-actions .gbm-teaser-video-link{flex:1 1 190px}}
+@media(max-width:450px){.gbm-teaser-actions{flex-direction:column;gap:9px}}
