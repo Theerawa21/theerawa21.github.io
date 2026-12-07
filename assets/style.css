@@ -964,3 +964,58 @@ html[lang="en"] .portfolio-section-tab strong,html[lang="en"] .portfolio-subpage
 @media(max-width:850px){.portfolio-section-tabs{grid-template-columns:1fr;gap:11px}.portfolio-section-tabs-main .portfolio-section-tab{min-height:120px}.portfolio-section-tab{min-height:90px;padding:18px 42px 18px 19px}.portfolio-section-tab strong{font-size:21px}.portfolio-subpage-list{grid-template-columns:1fr}}
 @media(max-width:600px){.portfolio-overview-section{padding:28px 0}.portfolio-section-tabs-main .portfolio-section-tab{min-height:110px}.portfolio-subpage-section{padding:26px 0}.portfolio-subpage-note{margin-top:6px;padding:16px}.portfolio-subpage-note a{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.portfolio-section-tab{transition:none}.portfolio-section-tab:hover{transform:none}}
+
+
+/* Friendly illustrated category icons: research, recognition and student mentoring */
+.portfolio-section-tab{overflow:hidden;isolation:isolate}
+.portfolio-section-visual{
+  position:relative;display:grid;place-items:center;align-self:flex-start;
+  width:72px;height:72px;flex-shrink:0;margin:0 0 8px;
+  border-radius:23px;border:1px solid #c8e4e1;
+  background:linear-gradient(145deg,#e3f7f0,#d2edec);
+  box-shadow:0 8px 20px #033b5110;line-height:1;
+}
+.portfolio-section-emoji{position:relative;z-index:1;font-size:39px;line-height:1.2;filter:drop-shadow(0 3px 2px #00000012)}
+.portfolio-section-spark{position:absolute;top:5px;right:6px;font-size:22px;font-weight:800;color:#0e8292}
+.portfolio-illustration-research{background:linear-gradient(135deg,#dff4ff,#c7ecea);border-color:#a5d3e3}
+.portfolio-illustration-awards{background:linear-gradient(135deg,#fff1ce,#f9db9d);border-color:#e5c77f}
+.portfolio-illustration-students{background:linear-gradient(135deg,#e8f2ff,#e1dffd);border-color:#c2c4ed}
+.portfolio-illustration-awards .portfolio-section-spark{color:#b07e15}
+.portfolio-illustration-students .portfolio-section-spark{color:#7164ac}
+.portfolio-section-tab:hover .portfolio-section-visual,.portfolio-section-tab:focus-visible .portfolio-section-visual{box-shadow:0 9px 23px #00596d18}
+.portfolio-section-tabs-main .portfolio-section-tab{min-height:225px}
+.portfolio-subpage .portfolio-section-visual{width:53px;height:53px;border-radius:17px;margin-bottom:4px}
+.portfolio-subpage .portfolio-section-emoji{font-size:30px}
+.portfolio-subpage .portfolio-section-spark{font-size:15px}
+.portfolio-subpage .portfolio-section-tab{min-height:152px}
+.portfolio-subpage .page-banner>.container{position:relative;padding-right:170px}
+.portfolio-hero-sticker{
+  position:absolute;top:50%;right:15px;transform:translateY(-50%) rotate(6deg);
+  display:grid;place-items:center;width:120px;height:120px;
+  border:2px solid #ffffff55;border-radius:36px;
+  background:linear-gradient(140deg,#def5f3,#8cced2);
+  box-shadow:0 14px 32px #0000002a, inset 0 0 0 6px #ffffff29;
+  color:#0b4756;
+}
+.portfolio-hero-sticker-research{background:linear-gradient(140deg,#e8f5fc,#9bd7eb)}
+.portfolio-hero-sticker-awards{background:linear-gradient(140deg,#fff1cf,#e4bb69)}
+.portfolio-hero-sticker-students{background:linear-gradient(140deg,#efeafa,#bcbaf0)}
+.portfolio-hero-sticker-emoji{font-size:70px;line-height:1}
+.portfolio-hero-star{position:absolute;color:#fff7b7;text-shadow:0 2px 5px #0004;font-size:29px;font-weight:700}
+.portfolio-hero-star-one{top:-17px;right:-10px}
+.portfolio-hero-star-two{bottom:-11px;left:-12px}
+@media(max-width:850px){
+  .portfolio-section-tabs-main .portfolio-section-tab{min-height:138px}
+  .portfolio-section-tabs-main .portfolio-section-visual{width:60px;height:60px;border-radius:19px;margin-bottom:2px}
+  .portfolio-section-tabs-main .portfolio-section-emoji{font-size:34px}
+  .portfolio-subpage .portfolio-section-tab{min-height:100px}
+  .portfolio-subpage .portfolio-section-visual{position:absolute;top:13px;left:15px;width:47px;height:47px;margin:0}
+  .portfolio-subpage .portfolio-section-emoji{font-size:26px}
+  .portfolio-subpage .portfolio-section-tab{padding-left:76px}
+}
+@media(max-width:680px){
+  .portfolio-subpage .page-banner>.container{padding-right:0}
+  .portfolio-hero-sticker{display:none}
+  .portfolio-section-tabs-main .portfolio-section-tab{min-height:134px}
+  .portfolio-subpage .portfolio-section-tab{min-height:95px}
+}
