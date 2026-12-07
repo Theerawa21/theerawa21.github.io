@@ -1032,3 +1032,9 @@ html[lang="en"] .portfolio-section-tab strong,html[lang="en"] .portfolio-subpage
 .hero-art-photo .hero-photo-frame>.portrait-view-full:focus-visible{
  outline:3px solid #fff;outline-offset:-5px;background:transparent;
 }
+
+/* The user's original 941x1672 photograph: show a sharp close-up without stretching. */
+.hero-art-photo .hero-photo-frame > img {
+  width:100%;height:100%;object-fit:cover;object-position:center top;
+  image-rendering:auto;filter:none;
+}
