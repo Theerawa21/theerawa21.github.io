@@ -106,6 +106,87 @@
       const toggle=()=>top.classList.toggle("ux-visible",window.scrollY>650);
       window.addEventListener("scroll",toggle,{passive:true});toggle();
     }
+
+    // Portfolio-wide emoji cues. Decorative only: headings and award data stay unchanged.
+    const emojiByPage = {
+      "index.html":"👋","en.html":"👋","about.html":"👤","expertise.html":"🧭",
+      "projects.html":"💡","publications.html":"📚",
+      "research-and-innovation.html":"🔬","recognition-and-awards.html":"🏆","student-mentoring.html":"🎓",
+      "awards-and-activities.html":"🏅","contact.html":"💌",
+      "green-business-market-2026.html":"🛍️","worth-learning-model.html":"🧠",
+      "impact-2021-2024.html":"📊","kanjaporn-saekhow.html":"🤝",
+      "thaicer-2026-3e2r.html":"📚","atina-model-best-practice-2569.html":"🧩",
+      "chula-innovative-teacher-award-2569.html":"📝",
+      "certificate-laudato-si-beee-2569.html":"🌿",
+      "ignite-soft-power-business-plan.html":"🔥",
+      "selected-achievements-2022-2024.html":"🏅"
+    };
+    const emojiByMenu = {
+      "index.html":"🏠","en.html":"🏠",
+      "about.html":"👤","en-about.html":"👤",
+      "projects.html":"💡","en-projects.html":"💡",
+      "publications.html":"🏆","en-publications.html":"🏆",
+      "contact.html":"✉️","en-contact.html":"✉️"
+    };
+    const emojiPatterns = [
+      [/zero[\s-]?waste|สิ่งแวดล้อม|environment|sustainab|laudato|รักษ์โลก|ปลอดขยะ|green/i,"🌱"],
+      [/business|ธุรกิจ|ผู้ประกอบการ|entrepreneur|soft power|market|การตลาด/i,"🛍️"],
+      [/award|รางวัล|เกียรติ|recognition|ชนะเลิศ|competition|ประกวด/i,"🏆"],
+      [/research|วิจัย|publication|บทความ|วิชาการ|academic/i,"🔬"],
+      [/student|นักเรียน|student mentoring|team|ทีม|ศิษย์/i,"🎓"],
+      [/innovation|นวัตกรรม|model|รูปแบบ|framework|พัฒนา/i,"💡"],
+      [/assessment|วัดผล|ประเมิน|result|ผลลัพธ์|impact|analysis|ข้อมูล|สถิติ/i,"📊"],
+      [/process|กระบวนการ|ขั้นตอน|stages|ขั้นที่|วิธีการ/i,"🧩"],
+      [/objective|วัตถุประสงค์|เป้าหมาย|goal/i,"🎯"],
+      [/contact|ติดต่อ|ร่วมมือ|collaboration|เครือข่าย|partners/i,"🤝"],
+      [/about|ประวัติ|experience|ประสบการณ์|ความเชี่ยวชาญ|expertise/i,"👤"],
+      [/learning|เรียนรู้|การเรียน|education|สอน|teaching/i,"📚"],
+      [/กิจกรรม|ข่าว|activities|news|event|recent/i,"🎉"],
+      [/overview|ภาพรวม|สรุป|summary|highlight|ผลงานเด่น/i,"✨"]
+    ];
+    const pageEmoji = emojiByPage[base] || "✨";
+    const decorative = (emoji, cls) => {
+      const icon = document.createElement("span");
+      icon.className = cls;
+      icon.setAttribute("aria-hidden","true");
+      icon.textContent = emoji;
+      return icon;
+    };
+    const insertHeadingEmoji = (heading, emoji, cls) => {
+      if (!heading || !emoji || heading.querySelector(".ux-emoji-title,.ux-emoji-section,.ux-emoji-card,.ux-emoji-intro")) return;
+      if (/^\s*[\p{Extended_Pictographic}\p{Regional_Indicator}]/u.test(heading.textContent || "")) return;
+      heading.insertBefore(decorative(emoji, cls), heading.firstChild);
+    };
+    const inferEmoji = (text, fallback) => {
+      for (const [pattern, emoji] of emojiPatterns) {
+        if (pattern.test(text || "")) return emoji;
+      }
+      return fallback;
+    };
+    // Give the same recognizable five navigation icons to both desktop and mobile menus.
+    for (const a of document.querySelectorAll(".desktop-nav a,.mobile-nav a,.ux-main-nav a")) {
+      const file = (a.getAttribute("href") || "").split(/[?#]/)[0].split("/").pop();
+      const icon = emojiByMenu[file];
+      if (icon && !a.querySelector(".ux-emoji-nav")) a.insertBefore(decorative(icon,"ux-emoji-nav"),a.firstChild);
+    }
+    if (main) {
+      if (isHome) {
+        insertHeadingEmoji(main.querySelector(".hero-overline,.hero-copy>.eyebrow"),"👋","ux-emoji-intro");
+      } else {
+        insertHeadingEmoji(main.querySelector("h1"),pageEmoji,"ux-emoji-title");
+      }
+      // Keep section headings scannable without decorating evidence tables or student name lists.
+      for (const heading of main.querySelectorAll("h2")) {
+        if (heading.closest(".portfolio-section-tab,nav,.ux-toc,figcaption,.award-people")) continue;
+        insertHeadingEmoji(heading,inferEmoji(heading.textContent,pageEmoji),"ux-emoji-section");
+      }
+      // Highlight only prominent summary cards, not every long research-list entry.
+      for (const heading of main.querySelectorAll(".cd-focus-card h3,.cd-work-card h3,.cd-highlight-card h3,.cd-project-card h3,.award-card h3")) {
+        insertHeadingEmoji(heading,inferEmoji(heading.textContent,pageEmoji),"ux-emoji-card");
+      }
+      // Dedicated icon for the three browse tabs already exists in HTML; never duplicate it.
+    }
+
   };
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",ready,{once:true});
   else ready();

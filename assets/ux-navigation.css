@@ -29,3 +29,25 @@
 html[lang="en"] .ux-main-nav a,html[lang="en"] .ux-breadcrumb,html[lang="en"] .ux-toc,html[lang="en"] .ux-page-end a,html[lang="en"] .ux-return-top{font-family:'DM Sans','Noto Sans Thai',system-ui,sans-serif}
 @media(max-width:680px){.ux-main-nav .ux-nav-inner{width:calc(100% - 24px);gap:2px}.ux-main-nav a{font-size:13px;padding:8px 10px}.ux-breadcrumb{width:calc(100% - 28px);font-size:12px}.ux-toc{margin:17px 13px}.ux-toc nav{grid-template-columns:1fr}.ux-page-end{margin:26px 14px 14px}.ux-page-end a{flex:1 1 145px;text-align:center}.ux-return-top{right:11px;bottom:11px}}
 @media(prefers-reduced-motion:reduce){.ux-main-nav a{transition:none}}
+
+/* Portfolio-wide emoji cues: decorative, accessible and responsive */
+.ux-emoji-nav{display:inline-block;flex:0 0 auto;font-size:16px;line-height:1.2;margin-right:7px;vertical-align:middle}
+.ux-main-nav .ux-emoji-nav{font-size:15px;margin-right:7px}
+.ux-emoji-intro{display:inline-block;margin-right:7px;vertical-align:middle;font-size:19px;line-height:1.1}
+.ux-emoji-title{
+  display:inline-grid;place-items:center;width:48px;height:48px;vertical-align:middle;
+  margin:0 13px 4px 0;border-radius:17px;background:#e9f6f5;
+  box-shadow:0 4px 12px #00000018;font-size:29px;line-height:1;
+}
+.page-banner .ux-emoji-title{background:#ffffff23;border:1px solid #ffffff58;box-shadow:none}
+.ux-emoji-section{
+  display:inline-block;vertical-align:-.07em;margin-right:9px;
+  font-size:.77em;line-height:1.1;white-space:nowrap;
+}
+.ux-emoji-card{display:inline-block;font-size:.88em;line-height:1.1;margin-right:8px;vertical-align:-.04em}
+.ux-emoji-intro,.ux-emoji-title,.ux-emoji-section,.ux-emoji-card,.ux-emoji-nav{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+@media(max-width:650px){
+ .ux-emoji-title{width:38px;height:38px;border-radius:12px;font-size:24px;margin-right:8px}
+ .ux-emoji-nav{font-size:15px;margin-right:6px}
+ .ux-emoji-section{margin-right:7px}
+}
