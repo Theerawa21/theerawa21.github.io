@@ -1019,3 +1019,16 @@ html[lang="en"] .portfolio-section-tab strong,html[lang="en"] .portfolio-subpage
   .portfolio-section-tabs-main .portfolio-section-tab{min-height:134px}
   .portfolio-subpage .portfolio-section-tab{min-height:95px}
 }
+
+/* Fix 2026-12-07: turn portrait full-photo control into an invisible image-sized link. */
+.hero-art-photo .hero-photo-frame>.portrait-view-full{
+ position:absolute;inset:0;top:0;right:0;bottom:0;left:0;display:block;
+ width:100%;height:100%;margin:0;padding:0;border:0;border-radius:inherit;
+ background:transparent;color:transparent;box-shadow:none;z-index:3;cursor:zoom-in;
+}
+.hero-art-photo .hero-photo-frame>.portrait-view-full:hover{
+ background:transparent;color:transparent;box-shadow:none;
+}
+.hero-art-photo .hero-photo-frame>.portrait-view-full:focus-visible{
+ outline:3px solid #fff;outline-offset:-5px;background:transparent;
+}
