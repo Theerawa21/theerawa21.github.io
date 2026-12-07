@@ -101,6 +101,36 @@
 .gbm-action{font-family:'Noto Sans Thai',sans-serif;font-size:15px}
 @media(max-width:650px){.gbm-article-section p{font-size:16px;line-height:1.92}.gbm-hero .gbm-lead{font-size:16px}}
 
+
+/* GREEN BUSINESS MARKET 2026 · campaign narrative & video */
+.gbm-story-section{background:var(--surface);padding:68px 0 70px;scroll-margin-top:95px}
+.gbm-story-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,65px);align-items:center}
+.gbm-story-copy{min-width:0;max-width:760px}
+.gbm-story-kicker{display:block;color:var(--teal);font:700 12px/1.6 var(--font-reading-en,'DM Sans',sans-serif);letter-spacing:.055em;margin-bottom:12px}
+.gbm-story-name{font:700 clamp(20px,2.3vw,28px)/1.35 'DM Sans',sans-serif;color:var(--text)!important;margin:0 0 6px!important}
+.gbm-story-copy h2{font:600 clamp(20px,2.4vw,29px)/1.4 'DM Sans','Noto Sans Thai',sans-serif;color:var(--text);margin:0 0 10px;text-wrap:balance}
+.gbm-story-motto{font-weight:600!important;color:var(--teal)!important;font-size:18px!important;line-height:1.75!important;margin:0 0 22px!important}
+.gbm-story-copy h3{font:500 clamp(22px,2.5vw,29px)/1.55 'Kanit','Noto Sans Thai',sans-serif;color:var(--text);margin:17px 0 11px}
+.gbm-story-copy>p:not(.gbm-story-name):not(.gbm-story-motto):not(.gbm-story-closing){color:var(--muted);font-family:'Noto Sans Thai',sans-serif;font-size:16px;line-height:1.93;margin:0 0 15px}
+.gbm-story-meta{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 18px}
+.gbm-story-meta span{display:inline-flex;align-items:center;padding:10px 13px;border:1px solid var(--line);border-radius:9px;background:var(--soft);font-family:'Noto Sans Thai',sans-serif;font-size:14px;line-height:1.65;color:var(--text)}
+.gbm-story-closing{font-weight:600!important;font-size:17px!important;color:var(--text)!important;line-height:1.75!important;margin:22px 0 0!important}
+.gbm-video-feature{overflow:hidden;background:var(--soft);border:1px solid var(--line);border-radius:19px;box-shadow:0 16px 42px #091b2520}
+.gbm-video-poster{display:block;position:relative;overflow:hidden;background:#0b1b31;aspect-ratio:16/9}
+.gbm-video-poster img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .22s ease}
+.gbm-video-poster:hover img{transform:scale(1.035)}
+.gbm-video-play{display:grid;place-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:54px;border-radius:15px;background:#e62117;color:white;font:700 24px/1 Arial,sans-serif;box-shadow:0 8px 30px #0007}
+.gbm-video-details{padding:24px 28px 29px}
+.gbm-video-details h3{font:500 clamp(20px,2vw,26px)/1.5 'Kanit','Noto Sans Thai',sans-serif;margin:4px 0 9px;color:var(--text)}
+.gbm-video-details p{font-size:15px;line-height:1.82;color:var(--muted);margin:0 0 18px}
+.gbm-video-link{display:inline-flex;align-items:center;justify-content:center;min-height:45px;padding:11px 20px;border-radius:9px;background:var(--teal);color:white!important;font-size:15px;font-weight:600;text-decoration:none!important}
+.gbm-video-link:hover{filter:brightness(.88)}
+html[lang="en"] .gbm-story-copy>p:not(.gbm-story-name):not(.gbm-story-motto):not(.gbm-story-closing){font-family:'DM Sans','Noto Sans Thai',sans-serif;line-height:1.8}
+html[lang="en"] .gbm-story-copy h3,html[lang="en"] .gbm-video-details h3{font-family:'DM Sans','Noto Sans Thai',sans-serif;font-weight:600}
+@media(max-width:880px){.gbm-story-layout{grid-template-columns:1fr}.gbm-video-feature{max-width:650px}.gbm-story-section{padding:49px 0 55px}}
+@media(max-width:520px){.gbm-story-section{padding:39px 0 44px}.gbm-story-copy h2{font-size:22px}.gbm-story-motto{font-size:16px!important}.gbm-video-details{padding:20px}.gbm-story-meta{flex-direction:column;align-items:stretch}}
+@media(prefers-reduced-motion:reduce){.gbm-video-poster img{transition:none}.gbm-video-poster:hover img{transform:none}}
+
 </style></head>
 <body class="inner-page">
 <a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
@@ -115,8 +145,29 @@
     <nav class="mobile-nav" id="mobile-nav" hidden aria-label="เมนูบนมือถือ"><a href="index.html">หน้าแรก</a><a href="about.html">ประวัติ</a><a href="projects.html" aria-current="page">ผลงาน</a><a href="publications.html">รางวัลและงานวิจัย</a><a href="contact.html">ติดต่อ</a></nav>
   </header>
 <main id="main" tabindex="-1" class="gbm-page">
-<section class="gbm-hero"><div class="container gbm-hero-inner"><div class="gbm-eyebrow">CASE STUDY · ENTREPRENEURSHIP EDUCATION · 2026</div><h1>การพัฒนาสมรรถนะผู้ประกอบการรุ่นเยาว์ผ่านการจัดการเรียนรู้เชิงประสบการณ์บนฐานอัตลักษณ์ไทยและการดำเนินธุรกิจอย่างยั่งยืน: กรณีศึกษา GREEN BUSINESS MARKET 2026</h1><p class="gbm-english" lang="en">Developing Young Entrepreneurial Competencies through Experiential Learning Based on Thai Cultural Identity and Sustainable Business: A Case Study of GREEN BUSINESS MARKET 2026</p><p class="gbm-lead">จากอัตลักษณ์ไทย สู่ธุรกิจสร้างสรรค์อย่างยั่งยืน — บทความวิชาการกรณีศึกษาการเรียนรู้ผ่านการลงมือทำของนักเรียนโรงเรียนเซนต์เทเรซา ร่วมกับมหาวิทยาลัยเทคโนโลยีมหานคร</p><div class="gbm-info"><span>3 ธันวาคม 2569</span><span>Thai Soft Power to Sustainable Business</span><span>โรงเรียนเซนต์เทเรซา</span></div><div class="gbm-actions"><a class="gbm-action" href="#overview">สำรวจผลการดำเนินงาน ↓</a><a class="gbm-action secondary" href="#full-article">อ่านบทความฉบับเต็ม ↗</a></div></div></section>
+<section class="gbm-hero"><div class="container gbm-hero-inner"><div class="gbm-eyebrow">CASE STUDY · ENTREPRENEURSHIP EDUCATION · 2026</div><h1>การพัฒนาสมรรถนะผู้ประกอบการรุ่นเยาว์ผ่านการจัดการเรียนรู้เชิงประสบการณ์บนฐานอัตลักษณ์ไทยและการดำเนินธุรกิจอย่างยั่งยืน: กรณีศึกษา GREEN BUSINESS MARKET 2026</h1><p class="gbm-english" lang="en">Developing Young Entrepreneurial Competencies through Experiential Learning Based on Thai Cultural Identity and Sustainable Business: A Case Study of GREEN BUSINESS MARKET 2026</p><p class="gbm-lead">จากอัตลักษณ์ไทย สู่ธุรกิจสร้างสรรค์อย่างยั่งยืน — บทความวิชาการกรณีศึกษาการเรียนรู้ผ่านการลงมือทำของนักเรียนโรงเรียนเซนต์เทเรซา ร่วมกับมหาวิทยาลัยเทคโนโลยีมหานคร</p><div class="gbm-info"><span>3 ธันวาคม 2569</span><span>Thai Soft Power to Sustainable Business</span><span>โรงเรียนเซนต์เทเรซา</span></div><div class="gbm-actions"><a class="gbm-action" href="#overview">สำรวจผลการดำเนินงาน ↓</a><a class="gbm-action secondary" href="#project-story">ชมวิดีโอและกิจกรรมโครงการ ↓</a><a class="gbm-action secondary" href="#full-article">อ่านบทความฉบับเต็ม ↗</a></div></div></section>
 <div class="container gbm-stats" aria-label="ตัวเลขผลการดำเนินงาน"><div class="gbm-stat"><strong>347</strong><span>นักเรียน ม.4–ม.6</span></div><div class="gbm-stat"><strong>38</strong><span>ร้านค้าธุรกิจ</span></div><div class="gbm-stat"><strong>6</strong><span>รางวัลพิเศษ</span></div><div class="gbm-stat"><strong>5</strong><span>ขั้นตอนการดำเนินโครงการ</span></div></div>
+<section class="gbm-story-section" id="project-story" aria-labelledby="gbm-story-heading">
+<div class="container gbm-story-layout">
+<div class="gbm-story-copy">
+<span class="gbm-story-kicker">🌿 โครงการการเรียนรู้เชิงสร้างสรรค์ · 2569</span>
+<p class="gbm-story-name">GREEN BUSINESS MARKET 2026</p>
+<h2 id="gbm-story-heading" lang="en">Thai Soft Power to Sustainable Business</h2>
+<p class="gbm-story-motto" lang="th">“จากอัตลักษณ์ไทย สู่ธุรกิจสร้างสรรค์อย่างยั่งยืน”</p>
+<h3>จากห้องเรียนสู่การเป็นผู้ประกอบการตัวจริง!</h3>
+<p>โรงเรียนเซนต์เทเรซา ร่วมกับมหาวิทยาลัยเทคโนโลยีมหานคร จัดโครงการ GREEN BUSINESS MARKET 2026 เปิดพื้นที่ให้นักเรียนระดับชั้นมัธยมศึกษาปีที่ 4–6 ได้นำความรู้ด้านการบัญชี การขาย และการเป็นผู้ประกอบการ มาต่อยอดสู่ธุรกิจจริง ผ่านการสร้างสรรค์ผลิตภัณฑ์ที่สะท้อนอัตลักษณ์ไทยทั้ง 4 ภูมิภาค</p>
+<p>เพราะการเรียนรู้ที่ดีที่สุด คือการลงมือทำจริง ไม่ใช่เพียงการสร้างรายได้ แต่คือการสร้างประสบการณ์ ความคิดสร้างสรรค์ และทักษะชีวิตเพื่ออนาคตที่ยั่งยืน</p>
+<div class="gbm-story-meta"><span>📅 3 ธันวาคม 2569</span><span>📍 อาคาร 350 ปี มิสซังสยาม โรงเรียนเซนต์เทเรซา</span></div>
+<p class="gbm-story-closing">ทุกไอเดียมีคุณค่า ทุกประสบการณ์คือก้าวแรกของความสำเร็จ! <span aria-hidden="true">💚</span></p>
+</div>
+<div class="gbm-video-feature">
+<a class="gbm-video-poster" href="https://youtu.be/kKNajSwBjas" target="_blank" rel="noopener noreferrer" aria-label="รับชมคลิปวิดีโอ GREEN BUSINESS MARKET 2026 บน YouTube">
+<img src="https://img.youtube.com/vi/kKNajSwBjas/hqdefault.jpg" alt="ภาพตัวอย่างคลิปวิดีโอ GREEN BUSINESS MARKET 2026" loading="lazy" decoding="async" width="480" height="360">
+<span class="gbm-video-play" aria-hidden="true">▶</span>
+</a>
+<div class="gbm-video-details"><span class="gbm-story-kicker">PROJECT VIDEO · YOUTUBE</span><h3>รับชมคลิปวิดีโอ GREEN BUSINESS MARKET 2026</h3><p>ชมบรรยากาศกิจกรรมและการลงมือทำธุรกิจจริงของนักเรียน</p><a href="https://youtu.be/kKNajSwBjas" class="gbm-video-link" target="_blank" rel="noopener noreferrer">▶ รับชมวิดีโอทาง YouTube ↗</a></div>
+</div>
+</div></section>
 <section class="gbm-overview" id="overview"><div class="container gbm-two"><div><span class="gbm-label">PROJECT OVERVIEW</span><h2>เมื่อห้องเรียนกลายเป็นพื้นที่ทดลองธุรกิจจริง</h2><p>โครงการ GREEN BUSINESS MARKET 2026 เปิดโอกาสให้นักเรียน ม.4–ม.6 เรียนรู้การเป็นผู้ประกอบการผ่านการศึกษาอัตลักษณ์ไทย ออกแบบสินค้า คิดต้นทุน วางแผนการตลาด และเปิดร้านค้าจริง พร้อมคำนึงถึงความรับผิดชอบต่อสังคมและสิ่งแวดล้อม</p><p>บทความนี้เป็นการนำเสนอและสังเคราะห์แนวทางการจัดการเรียนรู้จากการดำเนินโครงการ ไม่ใช่รายงานผลการทดลองวัดสมรรถนะก่อนและหลังเรียนรายบุคคล</p></div><nav class="gbm-quicklinks" aria-label="สารบัญบทความ"><h3>เลือกอ่านตามหัวข้อ</h3><a href="#abstract">บทคัดย่อ ↗</a><a href="#introduction">บทนำ ↗</a><a href="#theories">แนวคิดและทฤษฎี ↗</a><a href="#implementation">กระบวนการดำเนินงาน ↗</a><a href="#results">ผลการดำเนินโครงการ ↗</a><a href="#synthesis">องค์ความรู้ที่สังเคราะห์ ↗</a><a href="#conclusion">บทสรุป ↗</a><a href="#recommendations">ข้อเสนอแนะ ↗</a><a href="#references">เอกสารอ้างอิง ↗</a></nav></div></section>
 <section class="gbm-section" id="learning-process"><div class="container"><span class="gbm-label">LEARNING JOURNEY</span><h2>กระบวนการจัดการเรียนรู้ 5 ขั้นตอน</h2><div class="gbm-process"><article><b>01</b><h3>ศึกษาอัตลักษณ์</h3><p>ศึกษาทุนวัฒนธรรมและภูมิปัญญาท้องถิ่น</p></article><article><b>02</b><h3>พัฒนาต้นแบบ</h3><p>ออกแบบสินค้าและคำนึงถึงสิ่งแวดล้อม</p></article><article><b>03</b><h3>วางแผนธุรกิจ</h3><p>วิเคราะห์ตลาด คำนวณต้นทุนและกำหนดราคา</p></article><article><b>04</b><h3>ขายจริง</h3><p>บริหารร้านค้าและให้บริการลูกค้า</p></article><article><b>05</b><h3>ประเมินผล</h3><p>ประเมินผลงานและถอดบทเรียน</p></article></div></div></section>
 <section class="gbm-section gbm-results" id="results-overview"><div class="container"><span class="gbm-label">PROJECT OUTCOMES</span><h2>ภาพรวมผลการดำเนินโครงการ</h2><div class="gbm-results-inner"><div><p>นักเรียน 347 คน แบ่งเป็น ม.4 จำนวน 109 คน ม.5 จำนวน 108 คน และ ม.6 จำนวน 130 คน ร่วมดำเนินธุรกิจ 38 ร้านค้า การประเมินจำแนกระดับรางวัลร้านค้าได้ดังนี้</p><table class="gbm-result-table"><thead><tr><th scope="col">ระดับร้านค้า</th><th scope="col">ร้านค้า</th><th scope="col">นักเรียน</th></tr></thead><tbody><tr><td>เหรียญทอง</td><td>9</td><td>83</td></tr><tr><td>เหรียญเงิน</td><td>9</td><td>83</td></tr><tr><td>เหรียญทองแดง</td><td>20</td><td>181</td></tr></tbody><tfoot><tr><td>รวม</td><td>38</td><td>347</td></tr></tfoot></table><p>รางวัลพิเศษเพิ่มเติม 2 ประเภท ประเภทละ 3 รางวัล รวม 6 รางวัล ครอบคลุมนักเรียน 55 คน ตามข้อมูลในบทความต้นฉบับ</p></div><div class="gbm-graphic" aria-label="สัดส่วนร้านค้าตามระดับรางวัล"><div class="gbm-bar"><header><span>เหรียญทอง · 9 ร้านค้า</span><strong>23.68%</strong></header><div class="gbm-bar-track"><span class="gbm-bar-fill" style="width:23.68%"></span></div></div><div class="gbm-bar"><header><span>เหรียญเงิน · 9 ร้านค้า</span><strong>23.68%</strong></header><div class="gbm-bar-track"><span class="gbm-bar-fill" style="width:23.68%"></span></div></div><div class="gbm-bar"><header><span>เหรียญทองแดง · 20 ร้านค้า</span><strong>52.63%</strong></header><div class="gbm-bar-track"><span class="gbm-bar-fill" style="width:52.63%"></span></div></div><div class="gbm-caution">ตัวเลขแสดงการจัดระดับผลงานของร้านค้า โดยไม่อาจนำไปสรุประดับสมรรถนะผู้เรียนรายบุคคลได้โดยตรง</div></div></div></div></section>
