@@ -757,3 +757,16 @@ a.cd-text-link:hover,.cd-pub-collab a:hover{ text-decoration:underline}
 .cd-focus-more{margin-top:19px}
 .curated-home .cd-hero .hero-copy,.cd-publications .cd-pub-item,.cd-projects .cd-project-card{overflow-wrap:break-word}
 .curated-home .cd-work-card a,.cd-projects .cd-project-card a,.cd-publications .cd-pub-item{touch-action:manipulation}
+
+
+/* GBM 2026 portfolio teasers · 2026-12-07 */
+.gbm-portfolio-teaser{background:var(--surface);border-block:1px solid var(--line);padding:38px 0}
+.gbm-home-feature{background:var(--soft)}
+.gbm-portfolio-row{display:flex;align-items:center;justify-content:space-between;gap:34px}
+.gbm-portfolio-row>div{max-width:810px}
+.gbm-portfolio-row h2{font:500 clamp(25px,3.2vw,35px)/1.45 var(--font-th);color:var(--text);margin:7px 0 12px}
+html[lang="en"] .gbm-portfolio-row h2{font-family:var(--font-en)}
+.gbm-portfolio-row p{font-size:15px;line-height:1.85;color:var(--muted);margin:0}
+.gbm-portfolio-row .gbm-teaser-foot{font-size:13px;margin-top:8px}
+.gbm-portfolio-row .cd-more-link{flex:0 0 auto}
+@media(max-width:760px){.gbm-portfolio-row{flex-direction:column;align-items:stretch;gap:18px}.gbm-portfolio-row .cd-more-link{width:100%}.gbm-portfolio-teaser{padding:30px 0}}
