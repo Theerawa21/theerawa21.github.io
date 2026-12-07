@@ -855,3 +855,49 @@ html[lang="en"] .worth-feature-layout h2{font-family:var(--font-reading-en);font
 html[lang="en"] .worth-feature-layout p{font-family:var(--font-reading-en)}
 @media(max-width:770px){.worth-feature-layout{grid-template-columns:1fr;gap:22px}.worth-portfolio-feature{padding:30px 0}}
 @media(prefers-reduced-motion:reduce){.worth-feature-preview img{transition:none}.worth-feature-preview:hover img{transform:none}}
+
+/* Photo display clarity and full-size viewing | December 2026
+   Keep small source photographs close to their intrinsic size instead of enlarging them. */
+.cd-news-image{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px;
+  background:linear-gradient(145deg,#142d47,#0c2036);
+}
+.cd-news-image img{
+  display:block;
+  width:min(100%,360px);
+  max-height:none;
+  height:auto;
+  object-fit:contain;
+}
+.hero-photo-frame .portrait-view-full{
+  position:absolute;
+  z-index:4;
+  top:12px;
+  right:12px;
+  padding:7px 10px;
+  border:1px solid rgba(255,255,255,.6);
+  border-radius:9px;
+  background:rgba(6,25,44,.88);
+  box-shadow:0 3px 12px rgba(0,0,0,.18);
+  color:#fff;
+  font-size:12px;
+  font-weight:600;
+  line-height:1.35;
+  text-decoration:none;
+}
+.hero-photo-frame .portrait-view-full:hover,
+.hero-photo-frame .portrait-view-full:focus-visible{
+  background:#fff;
+  color:#12324c;
+  outline:2px solid #2bc3bd;
+  outline-offset:2px;
+}
+.cd-photo-original{margin-left:14px}
+@media(max-width:700px){
+  .cd-news-image{height:auto;min-height:230px;padding:12px}
+  .cd-news-image img{width:min(100%,360px);height:auto;max-height:none}
+  .cd-photo-original{display:inline-flex;margin:12px 0 0}
+}
