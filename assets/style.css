@@ -901,3 +901,24 @@ html[lang="en"] .worth-feature-layout p{font-family:var(--font-reading-en)}
   .cd-news-image img{width:min(100%,360px);height:auto;max-height:none}
   .cd-photo-original{display:inline-flex;margin:12px 0 0}
 }
+
+/* Streamlined portfolio overview and category navigation (2026-12-07) */
+.portfolio-award-feature{background:var(--paper);border-block:1px solid var(--line);padding:38px 0}
+.portfolio-award-layout{display:grid;grid-template-columns:minmax(150px,205px) minmax(0,1fr);gap:clamp(22px,3.5vw,46px);align-items:center}
+.portfolio-award-medal{min-height:218px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:20px 12px;background:linear-gradient(145deg,#fff9e9,#e5c476 65%,#b88737);border:1px solid #d7b56c;border-radius:20px;color:#543914;text-align:center;box-shadow:0 10px 26px #39251124}
+.portfolio-award-medal span{font-size:62px;line-height:1.3}
+.portfolio-award-medal strong{font-family:var(--font-th);font-weight:600;font-size:29px;line-height:1.4}
+.portfolio-award-medal small{font-size:12px;font-weight:700}
+.portfolio-award-copy h2{font:500 clamp(26px,3.1vw,38px)/1.45 var(--font-th);margin:7px 0 13px;color:var(--text)}
+html[lang="en"] .portfolio-award-copy h2{font-family:var(--font-reading-en);font-weight:600}
+.portfolio-award-copy p{font-family:var(--font-reading);font-size:15px;line-height:1.85;color:var(--muted);margin:7px 0}
+.portfolio-award-copy p strong{color:var(--text)}
+.portfolio-award-actions{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin-top:19px}
+.portfolio-award-actions a{display:inline-flex;min-height:46px;align-items:center;justify-content:center;text-align:center}
+.portfolio-anchor{display:block;scroll-margin-top:105px}
+.portfolio-jumps{display:flex;flex-wrap:wrap;gap:9px;align-items:center;padding-top:20px;padding-bottom:4px}
+.portfolio-jumps>span{color:var(--muted);font-size:13px;font-weight:700;padding-right:5px}
+.portfolio-jumps>a{display:inline-flex;align-items:center;min-height:39px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:600 13px/1.5 var(--font-reading);text-decoration:none}
+.portfolio-jumps>a:hover,.portfolio-jumps>a:focus-visible{background:var(--soft);border-color:var(--teal)}
+#zero-waste-2569-quicklinks,#featured-achievements,#recent-activities,#pub-category-1,#pub-category-2,#pub-category-3{scroll-margin-top:105px}
+@media(max-width:700px){.portfolio-award-feature{padding:26px 0}.portfolio-award-layout{grid-template-columns:1fr;gap:16px}.portfolio-award-medal{min-height:100px;flex-direction:row;gap:11px;padding:12px}.portfolio-award-medal span{font-size:40px}.portfolio-award-medal strong{font-size:23px}.portfolio-award-copy p{font-size:15px}.portfolio-award-actions{flex-direction:column}.portfolio-award-actions>a{width:100%}.portfolio-jumps{gap:7px;padding-top:14px}.portfolio-jumps>span{width:100%}}
