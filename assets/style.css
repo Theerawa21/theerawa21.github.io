@@ -922,3 +922,12 @@ html[lang="en"] .portfolio-award-copy h2{font-family:var(--font-reading-en);font
 .portfolio-jumps>a:hover,.portfolio-jumps>a:focus-visible{background:var(--soft);border-color:var(--teal)}
 #zero-waste-2569-quicklinks,#featured-achievements,#recent-activities,#pub-category-1,#pub-category-2,#pub-category-3{scroll-margin-top:105px}
 @media(max-width:700px){.portfolio-award-feature{padding:26px 0}.portfolio-award-layout{grid-template-columns:1fr;gap:16px}.portfolio-award-medal{min-height:100px;flex-direction:row;gap:11px;padding:12px}.portfolio-award-medal span{font-size:40px}.portfolio-award-medal strong{font-size:23px}.portfolio-award-copy p{font-size:15px}.portfolio-award-actions{flex-direction:column}.portfolio-award-actions>a{width:100%}.portfolio-jumps{gap:7px;padding-top:14px}.portfolio-jumps>span{width:100%}}
+
+/* Standalone navigation for the complete awards archive. */
+.cd-archive-summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:23px 26px;margin:26px 0 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.cd-archive-summary-text{min-width:0;flex:1}
+.cd-archive-summary h3{font-family:var(--font-reading);font-weight:600;font-size:clamp(20px,2.1vw,26px);line-height:1.5;margin:4px 0 7px;color:var(--text)}
+.cd-archive-summary p{font-family:var(--font-reading);font-size:15px;line-height:1.75;margin:0;color:var(--muted)}
+.cd-archive-summary .cd-more-link{display:inline-flex;align-items:center;justify-content:center;min-height:45px;flex:0 0 auto;text-align:center}
+html[lang="en"] .cd-archive-summary h3{font-family:var(--font-reading-en);font-weight:600}
+@media(max-width:750px){.cd-archive-summary{flex-direction:column;align-items:stretch;gap:14px;padding:19px}.cd-archive-summary .cd-more-link{width:100%}}
