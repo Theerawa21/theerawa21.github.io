@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "title": "TEMPLATE 4 สำหรับนักเรียน (Word)",
+    "titleEn": "TEMPLATE 4 for students (Word)",
+    "description": "ไฟล์ Word (.docx) สำหรับดาวน์โหลดและแก้ไข",
+    "descriptionEn": "Editable Word document (.docx)",
+    "file": "documents/template-4-students.docx"
+  },
+  {
+    "title": "TEMPLATE 4 สำหรับนักเรียน (PDF)",
+    "titleEn": "TEMPLATE 4 for students (PDF)",
+    "description": "ไฟล์ PDF สำหรับดาวน์โหลดและอ่าน",
+    "descriptionEn": "PDF document for reading and downloading",
+    "file": "documents/template-4-students.pdf"
+  }
+]
