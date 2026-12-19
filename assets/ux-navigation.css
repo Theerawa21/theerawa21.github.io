@@ -51,3 +51,6 @@ html[lang="en"] .ux-main-nav a,html[lang="en"] .ux-breadcrumb,html[lang="en"] .u
  .ux-emoji-nav{font-size:15px;margin-right:6px}
  .ux-emoji-section{margin-right:7px}
 }
+
+/* Six primary links use the compact menu before the header becomes crowded. */
+@media(max-width:1100px){.desktop-nav{display:none}.menu-toggle{display:grid}.mobile-nav{display:flex;flex-direction:column;gap:0;padding:10px 30px 19px;background:var(--surface);border-top:1px solid var(--line)}.mobile-nav a{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}}

@@ -13,6 +13,7 @@
       {name: en ? "About" : "ประวัติ", href:page("about")},
       {name: en ? "Projects" : "ผลงาน", href:page("projects")},
       {name: en ? "Awards & Research" : "รางวัลและงานวิจัย", href:page("publications")},
+      {name: en ? "Documents" : "เอกสารต่าง ๆ", href:page("documents")},
       {name: en ? "Contact" : "ติดต่อ", href:page("contact")}
     ];
     const base = path.replace(/^en-/, "");
@@ -20,7 +21,8 @@
       if (/^(index|en)\.html$/.test(path)) return 0;
       if (/^(about|expertise|kanjaporn-saekhow)\.html$/.test(base)) return 1;
       if (/^(projects|green-business-market-2026|worth-learning-model|impact-2021-2024)\.html$/.test(base)) return 2;
-      if (/^(contact)\.html$/.test(base)) return 4;
+      if (base === "documents.html") return 4;
+      if (/^(contact)\.html$/.test(base)) return 5;
       return 3;
     };
     const category = getCategory();
@@ -110,7 +112,7 @@
     // Portfolio-wide emoji cues. Decorative only: headings and award data stay unchanged.
     const emojiByPage = {
       "index.html":"👋","en.html":"👋","about.html":"👤","expertise.html":"🧭",
-      "projects.html":"💡","publications.html":"📚",
+      "projects.html":"💡","publications.html":"📚","documents.html":"📁",
       "research-and-innovation.html":"🔬","recognition-and-awards.html":"🏆","student-mentoring.html":"🎓",
       "awards-and-activities.html":"🏅","contact.html":"💌",
       "green-business-market-2026.html":"🛍️","worth-learning-model.html":"🧠",
@@ -126,6 +128,7 @@
       "about.html":"👤","en-about.html":"👤",
       "projects.html":"💡","en-projects.html":"💡",
       "publications.html":"🏆","en-publications.html":"🏆",
+      "documents.html":"📁","en-documents.html":"📁",
       "contact.html":"✉️","en-contact.html":"✉️"
     };
     const emojiPatterns = [

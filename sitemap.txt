@@ -27,3 +27,6 @@ https://theerawa21.github.io/recognition-and-awards.html
 https://theerawa21.github.io/en-recognition-and-awards.html
 https://theerawa21.github.io/student-mentoring.html
 https://theerawa21.github.io/en-student-mentoring.html
+
+https://theerawa21.github.io/documents.html
+https://theerawa21.github.io/en-documents.html

@@ -1,0 +1,4 @@
+.documents-empty{padding:36px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+.document-row{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.document-row h3{margin:0 0 8px;font-size:20px}.document-row p{color:var(--muted);margin:0}.document-row .button{flex-shrink:0;background:var(--navy);color:#fff}
+@media(max-width:650px){.document-row{align-items:flex-start;flex-direction:column}.documents-empty{padding:24px}}
