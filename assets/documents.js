@@ -3,7 +3,7 @@
   const list = document.getElementById('document-list');
   if (!list) return;
   const en = document.documentElement.lang.startsWith('en');
-  fetch('assets/documents.json').then(response => {
+  fetch('assets/documents.json', { cache: 'no-cache' }).then(response => {
     if (!response.ok) throw new Error('Document list unavailable');
     return response.json();
   }).then(documents => {
